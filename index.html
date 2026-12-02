@@ -868,7 +868,7 @@
   const SIGNUP = {
     // Every destination listed here that is filled in receives each sign-up. With none filled in, the page runs in demo mode.
     sinks: ['email', 'sheet'],
-    email: { to: ['andryandurai', 'gmail.com'].join('@') },                              // sign-ups are forwarded here (for now)
+    email: { to: 'clairnapp@gmail.com' },                              // sign-ups are forwarded here (for now)
     sheet: { url: '' },                                                   // Google Apps Script web app URL (see clairn-sheet-script.gs); empty = not connected yet
     supabase: { url: '', anonKey: '', table: 'signups' },               // e.g. https://YOURREF.supabase.co and the public anon key
     googleForm: { action: '', emailField: '' }                          // e.g. https://docs.google.com/forms/d/e/FORM_ID/formResponse and entry.1234567890
