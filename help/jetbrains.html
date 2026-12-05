@@ -25,7 +25,7 @@ a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}.brand{min-heig
 <h2>Who it is for</h2>
 <p>IntelliJ IDEA, Android Studio, PyCharm, WebStorm and other IntelliJ-based IDEs on platform build <strong>253 (2025.3)</strong> or newer, with Java 21. Check the build under <strong>Help &rarr; About</strong>. The plugin is installed from a ZIP file (<strong>Settings &rarr; Plugins &rarr; gear menu &rarr; Install Plugin from Disk</strong>). There is no Marketplace listing.</p>
 <h2>Pair and link a project</h2>
-<ol><li>Start the Clairn agent on your computer and get its token. Keep the token private.</li>
+<ol><li>Start the Clairn collector on your computer (the app does not start it). In a second PowerShell window in Clairn's <code>agent</code> folder run <code>.\clairn-agent.exe token --send-only</code> to get the <strong>send-only token</strong>: it can add activity but cannot read your records or change settings. Keep it private.</li>
 <li>In Clairn open the project's editor connection controls and copy its project ID.</li>
 <li>In the IDE choose <strong>Tools &rarr; Clairn &rarr; Pair Agent and Link Project</strong>. Keep the default address <code>http://127.0.0.1:43123</code>, paste the project ID and the token, and save.</li>
 <li>Choose <strong>Test Agent Connection</strong>. This checks the connection only. It does not start capture.</li>
